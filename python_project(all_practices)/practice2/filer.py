@@ -1,0 +1,12 @@
+file = open('mani.txt' , 'r')
+read1 = file.read()
+lines = read1.splitlines()
+count_lines = len(lines)
+words = read1.split()
+word_count = len(words)
+char_count = len(read1)
+print('about lines :',count_lines)
+print('words :',word_count)
+print('char :',char_count)
+
+file.close()
